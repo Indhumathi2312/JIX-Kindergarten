@@ -1,22 +1,23 @@
-import React from 'react'
-import HomeFirst from './HomeFirst'
-import HomeSecond from './HomeSecond'
-import HomeThird from './HomeThird'
-import HomeFour from './HomeFour'
-import HomeFive from './HomeFive'
-import HomeSix from './HomeSix'
+import React from "react";
+import HomeSecond from "../../Components/HomeSecond";
+import HomeThird from "../../Components/HomeThird";
+import HomeFour from "../../Components/HomeFour/Index";
+import HomeFive from "./HomeFive";
+import HomeSix from "../../Components/HomeSix";
+import HomeFirst from "./HomeFirst";
+
 
 const Home = () => {
   return (
-   <>
-   <HomeFirst/>
-   <HomeSecond/>
-   <HomeThird/>
-   <HomeFour/>
-   <HomeFive/>
-   <HomeSix/>
-   </>
-  )
-}
+    <>
+      <HomeFirst />
+      <HomeSecond />
+      <HomeThird />
+      <HomeFour />
+      <HomeFive />
+      <HomeSix />
+    </>
+  );
+};
 
-export default Home
+export default Home;

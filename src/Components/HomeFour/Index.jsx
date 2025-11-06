@@ -5,7 +5,7 @@ import C3 from "../../assets/Class3.jpg";
 import C4 from "../../assets/Class4.jpg";
 import C5 from "../../assets/Class5.jpg";
 import C6 from "../../assets/Class6.jpg";
-import Button from "../../Components/Button/Index";
+import Button from "../Button/Index";
 const HomeFour = () => {
   const Classes = [
     {

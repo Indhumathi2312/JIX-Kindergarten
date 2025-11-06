@@ -1,5 +1,5 @@
 import React from "react";
-import Button from "../../Components/Button/Index";
+import Button from "../Button/Index";
 import D1 from "../../assets/Draw.png";
 
 const HomeThird = () => {
