@@ -1,5 +1,5 @@
 import React from "react";
-import H1 from "../../assets/H-1.jpg";
+import H1 from "../../assets/H-1.webp";
 import Button from "../../Components/Button/Index";
 
 const HomeFirst = () => {

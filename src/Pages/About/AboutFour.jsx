@@ -1,10 +1,10 @@
 import React from "react";
-import T1 from "../../assets/Teach1.jpg";
-import T2 from "../../assets/Teach2.jpg";
-import T3 from "../../assets/Teach3.jpg";
-import T4 from "../../assets/teach4.jpg";
-import T5 from "../../assets/teach5.jpg";
-import T6 from "../../assets/teach6.jpg";
+import T1 from "../../assets/Teach1.webp";
+import T2 from "../../assets/Teach2.webp";
+import T3 from "../../assets/Teach3.webp";
+import T4 from "../../assets/teach4.webp";
+import T5 from "../../assets/teach5.webp";
+import T6 from "../../assets/teach6.webp";
 
 const AboutFour = () => {
   const Teacher = [

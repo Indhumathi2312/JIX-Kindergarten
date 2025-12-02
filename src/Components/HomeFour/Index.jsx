@@ -1,10 +1,10 @@
 import React from "react";
-import C1 from "../../assets/Class1.jpg";
-import C2 from "../../assets/Class7.jpg";
-import C3 from "../../assets/Class3.jpg";
-import C4 from "../../assets/Class4.jpg";
-import C5 from "../../assets/Class5.jpg";
-import C6 from "../../assets/Class6.jpg";
+import C1 from "../../assets/Class1.webp";
+import C2 from "../../assets/Class7.webp";
+import C3 from "../../assets/Class3.webp";
+import C4 from "../../assets/Class4.webp";
+import C5 from "../../assets/Class5.webp";
+import C6 from "../../assets/Class6.webp";
 import Button from "../Button/Index";
 const HomeFour = () => {
   const Classes = [

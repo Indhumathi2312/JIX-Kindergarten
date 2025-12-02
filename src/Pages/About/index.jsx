@@ -1,6 +1,6 @@
 import React from "react";
 import Background from "../../Components/Background/Index";
-import About1 from "../../assets/About1.jpg"
+import About1 from "../../assets/About1.webp"
 import Aboutsecond from "./Aboutsecond";
 import HomeThird from "../../Components/HomeThird/Index";
 import AboutFour from "./AboutFour";

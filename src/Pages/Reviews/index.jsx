@@ -1,6 +1,6 @@
 import React from 'react'
 import Background from '../../Components/Background/Index'
-import R1 from "../../assets/Reviews1.jpg"
+import R1 from "../../assets/Reviews1.webp"
 import ReviewsSecond from './ReviewsSecond'
 
 const Reviews = () => {

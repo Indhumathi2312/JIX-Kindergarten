@@ -1,6 +1,6 @@
 import React from "react";
 import Background from "../../Components/Background/Index";
-import Classes1 from "../../assets/Classes1.jpg";
+import Classes1 from "../../assets/Classes1.webp";
 import HomeSecond from "../../Components/HomeSecond/Index";
 import ClassesThird from "./ClassesThird";
 import HomeFour from "../../Components/HomeFour/Index";
